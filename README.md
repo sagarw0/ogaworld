@@ -26,6 +26,6 @@ Open `index.html` in a browser.
 
 ## Product links
 - ERP: https://erp.ogaworld.in
-- SmartSalon: https://samartsalon.ogaworld.in
+- SmartSalon: https://smartsalon.ogaworld.in
 
 Check the SmartSalon hostname is correct before publishing.
